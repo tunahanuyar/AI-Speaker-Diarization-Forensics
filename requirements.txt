@@ -1,0 +1,8 @@
+torch
+torchaudio
+pyannote.audio
+huggingface_hub
+pydub
+numpy
+soundfile
+# FFmpeg system wide installation required
